@@ -1,8 +1,8 @@
 {
-  "version": "V2.17.12.2026",
-  "version_code": 20261217,
+  "version": "V2.18.12.2026",
+  "version_code": 20261218,
   "force_update": false,
-  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.17.12.2026/SilverFlashPro.exe",
-  "sha256": "5BCC5497BD27B94AC4EF87CFF395A0D24B50982FDAC85FF2B9DBB579FC02DFDC",
-  "changelog": "- Upgraded to SilverFlashPro V2.17.12.2026\n- Built-in GitHub Releases Auto-Updater (SHA-256 + PE verified)\n- MediaTek PRELOADER/BROM + META tab with Brand/Model & 7 Operations\n- Fixed Auto DA V5/V6 selection for Redmi 14C (lake) & Helio G81/G85/G88"
+  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.18.12.2026/SilverFlashPro.exe",
+  "sha256": "80AAC85F945D24304F58D47B682CF5DEF20D85BA758105CA5A69FFF23EB74722",
+  "changelog": "- Upgraded to SilverFlashPro V2.18.12.2026\n- Renamed ERASE FRP ROOTED button (red danger style)\n- Built-in GitHub Releases Auto-Updater (SHA-256 + PE verified)\n- MediaTek PRELOADER/BROM + META tab with Brand/Model & 7 Operations"
 }
