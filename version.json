@@ -1,8 +1,8 @@
 {
-  "version": "V2.18.12.2026",
-  "version_code": 20261218,
+  "version": "V2.19.12.2026",
+  "version_code": 20261219,
   "force_update": false,
-  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.18.12.2026/SilverFlashPro.exe",
-  "sha256": "80AAC85F945D24304F58D47B682CF5DEF20D85BA758105CA5A69FFF23EB74722",
-  "changelog": "- Upgraded to SilverFlashPro V2.18.12.2026\n- Renamed ERASE FRP ROOTED button (red danger style)\n- Built-in GitHub Releases Auto-Updater (SHA-256 + PE verified)\n- MediaTek PRELOADER/BROM + META tab with Brand/Model & 7 Operations"
+  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.19.12.2026/SilverFlashPro.exe",
+  "sha256": "380348C64204A5B21F626E628A269EB696E65EB710B3A70CB402D98019F555CE",
+  "changelog": "- Upgraded to SilverFlashPro V2.19.12.2026\n- Bundled certifi Mozilla CA store (fixes SSL download on all Windows 10/11 PCs)\n- Renamed ERASE FRP ROOTED button (red danger style)\n- MediaTek PRELOADER/BROM + META tab with Brand/Model & 7 Operations"
 }
