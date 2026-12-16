@@ -1,8 +1,8 @@
 {
-  "version": "V2.20.12.2026",
-  "version_code": 20261220,
+  "version": "V2.21.12.2026",
+  "version_code": 20261221,
   "force_update": false,
-  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.20.12.2026/SilverFlashPro.exe",
-  "sha256": "379C92A8EECFA601E631449A5848F212ABC61F088AD2116F9472BC7110BA3B80",
-  "changelog": "- Upgraded to SilverFlashPro V2.20.12.2026\n- Cleaner MediaTek PRELOADER/BROM layout (compact Operations UI)\n- Renamed Unlock FRP Rooted button (red danger style)\n- Built-in GitHub Releases Auto-Updater (certifi SSL + SHA-256 verified)"
+  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.21.12.2026/SilverFlashPro.exe",
+  "sha256": "A559EA3573380450299CF1B4DE878322FED44795F6A27BF0F80FA7EF9E2B0746",
+  "changelog": "- Upgraded to SilverFlashPro V2.21.12.2026\n- Added OPPO A31 (CPH2015 / MT6765) & Tecno Spark Go 1S (KL4h) support\n- Native Windows UsbDk + Smart Live-CID EMI Auto-Fallback for MediaTek BROM/Preloader\n- Fixed MediaTek GPT read, windowed stdout guard & zero-crash USB reboot cleanup\n- Updated SilverFlashPro.apk v1.3.0 (safe OTA Stopper — fixes Vivo Y04 freeze)\n- Same-folder Auto-Updater (auto-replaces old EXE with certifi SSL + SHA-256 verified)"
 }
