@@ -3,6 +3,6 @@
   "version_code": 20261220,
   "force_update": false,
   "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.20.12.2026/SilverFlashPro.exe",
-  "sha256": "7D883580BAA4DFE6E0CC51FB70D96ACE945406E43A2A607605E3506905E43865",
+  "sha256": "379C92A8EECFA601E631449A5848F212ABC61F088AD2116F9472BC7110BA3B80",
   "changelog": "- Upgraded to SilverFlashPro V2.20.12.2026\n- Cleaner MediaTek PRELOADER/BROM layout (compact Operations UI)\n- Renamed Unlock FRP Rooted button (red danger style)\n- Built-in GitHub Releases Auto-Updater (certifi SSL + SHA-256 verified)"
 }
