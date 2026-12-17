@@ -1,8 +1,8 @@
 {
-  "version": "V2.21.12.2026",
-  "version_code": 20261221,
+  "version": "V2.22.12.2026",
+  "version_code": 20261222,
   "force_update": false,
-  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.21.12.2026/SilverFlashPro.exe",
-  "sha256": "A559EA3573380450299CF1B4DE878322FED44795F6A27BF0F80FA7EF9E2B0746",
-  "changelog": "- Upgraded to SilverFlashPro V2.21.12.2026\n- Added OPPO A31 (CPH2015 / MT6765) & Tecno Spark Go 1S (KL4h) support\n- Native Windows UsbDk + Smart Live-CID EMI Auto-Fallback for MediaTek BROM/Preloader\n- Fixed MediaTek GPT read, windowed stdout guard & zero-crash USB reboot cleanup\n- Updated SilverFlashPro.apk v1.3.0 (safe OTA Stopper — fixes Vivo Y04 freeze)\n- Same-folder Auto-Updater (auto-replaces old EXE with certifi SSL + SHA-256 verified)"
+  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.22.12.2026/SilverFlashPro.exe",
+  "sha256": "78CDAD0474004EDBA89011F57945E50E6271DAC17BAA5C33F936A0374838017C",
+  "changelog": "- Upgraded to SilverFlashPro V2.22.12.2026\n- MediaTek Factory Reset + FRP: Safe BCB Recovery Wipe (misc/para) + Auto-Reboot (HOME_SCREEN)\n- Expanded MediaTek & Unisoc models (OPPO CPH cleanup, Realme, Infinix, Tecno, Itel, OPPO A6c)\n- Added Unisoc (Spreadtrum) Tab: BOOTROM (FDL1/FDL2/.PAC, Flash, Partition Manager) & Diag Mode\n- Hardened MediaTek, Unisoc, UFS ISP & eMMC ISP zero-brick / zero-freeze safety guardrails\n- Cleaner MediaTek console logs (removed Step prefix & completion popups)\n- Native Windows UsbDk + Smart Live-CID EMI Auto-Fallback for MediaTek BROM/Preloader\n- Same-folder Auto-Updater (auto-replaces old EXE with certifi SSL + SHA-256 verified)"
 }
