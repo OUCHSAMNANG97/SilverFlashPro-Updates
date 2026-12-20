@@ -3,6 +3,6 @@
   "version_code": 20261224,
   "force_update": false,
   "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.24.12.2026/SilverFlashPro.exe",
-  "sha256": "36D92B17FF4C3CF3AA20B303D371C32186FD430B84E22230A90E4ABBD33AD309",
+  "sha256": "E7DFD8AD1D4030601369D3F832E39FA1A2D46677269AFED24F8D7A4CBB16FDD5",
   "changelog": "- Upgraded to SilverFlashPro V2.24.12.2026\n- MediaTek Factory Reset + FRP: Safe BCB Recovery Wipe (misc/para) + Auto-Reboot (HOME_SCREEN)\n- Expanded MediaTek & Unisoc models (OPPO CPH cleanup, Realme, Infinix, Tecno, Itel, OPPO A6c)\n- Added Unisoc (Spreadtrum) Tab: BOOTROM (FDL1/FDL2/.PAC, Flash, Partition Manager) & Diag Mode\n- Hardened MediaTek, Unisoc, UFS ISP & eMMC ISP zero-brick / zero-freeze safety guardrails\n- Cleaner MediaTek console logs (removed Step prefix & completion popups)\n- Native Windows UsbDk + Smart Live-CID EMI Auto-Fallback for MediaTek BROM/Preloader\n- Same-folder Auto-Updater (auto-replaces old EXE with certifi SSL + SHA-256 verified)"
 }
