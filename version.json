@@ -1,8 +1,8 @@
 {
-  "version": "V2.26.12.2026",
-  "version_code": 20261226,
+  "version": "V2.27.12.2026",
+  "version_code": 20261227,
   "force_update": false,
-  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.26.12.2026/SilverFlashPro.exe",
-  "sha256": "C6E0A79C535ECD544C63A4A9229C68FAF8FDF15F6728A94BAA912885B851951C",
-  "changelog": "- Upgraded to SilverFlashPro V2.26.12.2026\n- MediaTek Factory Reset + FRP: Safe BCB Recovery Wipe (misc/para) + Auto-Reboot (HOME_SCREEN)\n- Expanded MediaTek & Unisoc models (OPPO CPH cleanup, Realme, Infinix, Tecno, Itel, OPPO A6c)\n- Added Unisoc (Spreadtrum) Tab: BOOTROM (FDL1/FDL2/.PAC, Flash, Partition Manager) & Diag Mode\n- Hardened MediaTek, Unisoc, UFS ISP & eMMC ISP zero-brick / zero-freeze safety guardrails\n- Cleaner MediaTek console logs (removed Step prefix & completion popups)\n- Native Windows UsbDk + Smart Live-CID EMI Auto-Fallback for MediaTek BROM/Preloader\n- Same-folder Auto-Updater (auto-replaces old EXE with certifi SSL + SHA-256 verified)"
+  "download_url": "https://github.com/OUCHSAMNANG97/SilverFlashPro-Updates/releases/download/V2.27.12.2026/SilverFlashPro.exe",
+  "sha256": "08733F8AC14E76082D1FBF769BD7C2C1EDE8704DD736883D0C7ED0DA54395FCD",
+  "changelog": "- Upgraded to SilverFlashPro V2.27.12.2026\n- Updated bundled Android APKs (LSPrivilege-v1.2, TimerRoot, KernelSU_v3.3.1, RootMyVivo1.5.3)\n- MediaTek Factory Reset + FRP: Safe BCB Recovery Wipe (misc/para) + Auto-Reboot (HOME_SCREEN)\n- Expanded MediaTek & Unisoc models (OPPO CPH cleanup, Realme, Infinix, Tecno, Itel, OPPO A6c)\n- Added Unisoc (Spreadtrum) Tab: BOOTROM (FDL1/FDL2/.PAC, Flash, Partition Manager) & Diag Mode\n- Hardened MediaTek, Unisoc, UFS ISP & eMMC ISP zero-brick / zero-freeze safety guardrails\n- Cleaner MediaTek console logs (removed Step prefix & completion popups)\n- Native Windows UsbDk + Smart Live-CID EMI Auto-Fallback for MediaTek BROM/Preloader\n- Same-folder Auto-Updater (auto-replaces old EXE with certifi SSL + SHA-256 verified)"
 }
